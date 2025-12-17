@@ -1,4 +1,82 @@
+# ===============================
+# Android / Gradle
+# ===============================
+
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+build/
+
+# Gradle
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+
+# Local configuration
+local.properties
+
+# Logs
+*.log
+
+# Proguard
+proguard/
+
+# Android Studio
+.idea/
 *.iml
+*.ipr
+*.iws
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# NDK
+.externalNativeBuild/
+.cxx/
+
+# Kotlin
+.kotlin/
+
+# Lint
+lint/intermediates/
+lint/generated/
+lint/outputs/
+lint/tmp/
+
+# Unit test reports
+test-results/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+fastlane/readme.md
+
+# Firebase
+google-services.json
+
+# Keystore (VERY IMPORTANT)
+*.jks
+*.keystore
+
+# ===============================
+# End
+# ===============================*.iml
 .gradle
 /local.properties
 /.idea/caches
